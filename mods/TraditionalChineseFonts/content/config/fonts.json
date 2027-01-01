@@ -12,11 +12,8 @@
 	],
 	"trueType" : {
 		"BIGFONT" : {
-			"file" : "NotoSansTC.ttf",
+			"file" : "NotoSansTC-Bold.ttf",
 			"size" : 22,
-			"style" : [
-				"bold"
-			],
 			"blend" : true
 		},
 		"CALLI10R" : {
@@ -56,11 +53,8 @@
 			"noShadow" : true
 		},
 		"VERD10B" : {
-			"file" : "NotoSansTC.ttf",
+			"file" : "NotoSansTC-Bold.ttf",
 			"size" : 13,
-			"style" : [
-				"bold"
-			],
 			"blend" : true
 		}
 	}
