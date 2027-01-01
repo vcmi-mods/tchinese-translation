@@ -1,3 +1,11 @@
 {
-  "sequences": [{"group": 0, "frames": ["tc-settings/SOLOAD-0.png", "tc-settings/SOLOAD-1.png"]}]
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"tc-settings/SOLOAD-0.png",
+				"tc-settings/SOLOAD-1.png"
+			]
+		}
+	]
 }
